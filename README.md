@@ -21,3 +21,6 @@ Upload the project files to a GitHub repository. Enable GitHub Pages (Settings â
 
 ## AI assistance
 Follow your institution's AI-use rules and disclose assistance where required. Be ready to explain your dataset, charts, filters and limitations.
+## Tableau Public Dashboard
+
+View Dashboard:[ YOUR_TABLEAU_LINK](https://public.tableau.com/authoring/EVMarketPerformanceandInsights_17987406533170/EVMarketInsightsStory#1)
